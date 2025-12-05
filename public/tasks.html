@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks - Aura App</title>
+    <meta name="description" content="Manage your daily tasks efficiently.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aura<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tasks.html" class="active">Tasks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact" class="btn-primary">Get Started</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="tasks" class="tasks-section" style="padding-top: 120px;">
+            <div class="section-header">
+                <h2>Daily Tasks</h2>
+                <p>View all scheduled tasks</p>
+            </div>
+            <div class="task-container">
+                <div class="admin-notice">
+                    <p>📝 This is a view-only page. To add or manage tasks, please <a href="admin-login.html">login to
+                            the admin panel</a>.</p>
+                </div>
+                <div id="task-list" class="task-list">
+                    <!-- Tasks will be injected here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Aura App. Built with ❤️ and Node.js.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

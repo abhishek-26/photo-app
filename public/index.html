@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Node.js App</title>
+    <meta name="description" content="A premium basic website built with Vanilla JS and Node.js">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-gradient"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aura<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="tasks.html">Tasks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="admin-login.html" class="btn-primary">Admin</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in-up">Build <span class="gradient-text">Beautiful</span> Web Experiences.</h1>
+                <p class="fade-in-up delay-1">A high-performance template powered by Node.js and Vanilla technologies.
+                    Crafted for speed, designed for impact.</p>
+                <div class="cta-group fade-in-up delay-2">
+                    <button id="server-check-btn" class="btn-primary">Check Server Status</button>
+                    <button class="btn-secondary">Learn More</button>
+                </div>
+                <div id="api-response" class="status-message hidden"></div>
+            </div>
+            <div class="hero-visual fade-in-up delay-3">
+                <div class="glass-card float-animation">
+                    <div class="card-icon">🚀</div>
+                    <h3>Fast Performance</h3>
+                    <p>Optimized for speed and efficiency.</p>
+                </div>
+                <div class="glass-card float-animation delay-float">
+                    <div class="card-icon">🎨</div>
+                    <h3>Modern Design</h3>
+                    <p>Aesthetics that inspire and engage.</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="features" class="features">
+            <div class="section-header">
+                <h2>Why Choose Us</h2>
+                <p>Everything you need to build the next big thing.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon-box">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Powered by a lightweight Node.js backend for minimal latency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">💎</div>
+                    <h3>Premium UI</h3>
+                    <p>Glassmorphism and smooth animations out of the box.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">📱</div>
+                    <h3>Fully Responsive</h3>
+                    <p>Looks perfect on any device, from mobile to desktop.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Aura App. Built with ❤️ and Node.js.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Aura App</title>
+    <meta name="description" content="Admin dashboard for managing tasks and photos">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>🔐 Admin Panel</h2>
+                <p id="admin-username"></p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#tasks" class="nav-item active" data-section="tasks">
+                    <span>📋</span> Manage Tasks
+                </a>
+                <a href="#gallery" class="nav-item" data-section="gallery">
+                    <span>🖼️</span> Manage Gallery
+                </a>
+                <a href="#posts" class="nav-item" data-section="posts">
+                    <span>✍️</span> Manage Posts
+                </a>
+                <a href="index.html" class="nav-item">
+                    <span>🏠</span> View Site
+                </a>
+                <button id="logout-btn" class="nav-item logout-btn">
+                    <span>🚪</span> Logout
+                </button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="section-title">Manage Tasks</h1>
+            </header>
+
+            <!-- Tasks Section -->
+            <section id="tasks-section" class="content-section active">
+                <div class="card">
+                    <h3>Add New Task</h3>
+                    <form id="task-form" class="admin-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="task-desc">Task Description</label>
+                                <input type="text" id="task-desc" placeholder="What needs to be done?" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="task-date">Due Date</label>
+                                <input type="date" id="task-date" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Add Task</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>All Tasks</h3>
+                    <div id="task-list" class="task-list">
+                        <!-- Tasks will be injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery-section" class="content-section">
+                <div class="card">
+                    <h3>Upload Photo</h3>
+                    <form id="photo-form" class="admin-form">
+                        <div class="form-group">
+                            <label for="photo-input">Select Photo</label>
+                            <input type="file" id="photo-input" accept="image/*" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Upload Photo</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>All Photos</h3>
+                    <div id="photo-grid" class="photo-grid">
+                        <!-- Photos will be injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Posts Section -->
+            <section id="posts-section" class="content-section">
+                <div class="card">
+                    <h3>Create / Edit Post</h3>
+                    <form id="post-form" class="admin-form">
+                        <div class="form-row">
+                            <div class="form-group" style="flex:1">
+                                <label for="post-title">Title</label>
+                                <input type="text" id="post-title" placeholder="Post title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="post-category">Category</label>
+                                <input type="text" id="post-category" placeholder="News">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="post-excerpt">Excerpt</label>
+                            <input type="text" id="post-excerpt" placeholder="Short summary">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="post-content">Content (HTML allowed)</label>
+                            <textarea id="post-content" rows="8" placeholder="Full content"></textarea>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="post-image">Feature Image</label>
+                                <input type="file" id="post-image" accept="image/*">
+                            </div>
+                        </div>
+
+                        <input type="hidden" id="post-id">
+                        <button type="submit" class="btn-primary">Save Post</button>
+                        <button type="button" id="post-cancel" class="btn-secondary">Cancel</button>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h3>All Posts</h3>
+                    <div id="posts-list" class="task-list">
+                        <!-- Posts will be injected here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+</body>
+
+</html>
